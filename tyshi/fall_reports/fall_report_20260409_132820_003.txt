@@ -1,0 +1,29 @@
+Fall Incident Report #3
+========================================================================
+Generated at: 2026-04-09 13:28:21
+Incident time: 09 April 2026 01:28:21 PM
+Video file: C:\Users\krish\Desktop\tyshi\fall_videos\fall_20260409_132820_Left_Wrist.mp4
+Impact area: Left Wrist
+Risk level: MEDIUM
+Possible injuries: Colles fracture | Scaphoid fracture | TFCC tear
+
+Patient Summary
+------------------------------------------------------------------------
+On 09 April 2026 01:28:21 PM, the system detected a fall and estimated that the first
+major impact happened around the left wrist.
+
+The current injury risk estimate is MEDIUM. Possible injuries flagged by the system
+include Colles fracture , Scaphoid fracture , TFCC tear.
+
+Motion analysis observed a peak downward spike count of 2 monitored joints, with posture
+confirmation after 0.62 seconds.
+
+The estimated floor reference at detection time was 0.898 in normalized frame coordinates.
+The saved clip includes roughly 5.0 seconds of buffered footage.
+
+The fall appears to have stressed the left wrist. Monitor swelling, reduced movement, and
+persistent pain, and seek medical review if symptoms continue.
+
+Important note
+------------------------------------------------------------------------
+This report is an automated support summary, not a medical diagnosis. If the patient has severe pain, head injury symptoms, confusion, trouble breathing, or cannot stand safely, seek emergency help.

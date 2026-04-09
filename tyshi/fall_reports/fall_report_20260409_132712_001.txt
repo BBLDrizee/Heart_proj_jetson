@@ -1,0 +1,29 @@
+Fall Incident Report #1
+========================================================================
+Generated at: 2026-04-09 13:27:12
+Incident time: 09 April 2026 01:27:12 PM
+Video file: C:\Users\krish\Desktop\tyshi\fall_videos\fall_20260409_132712_Left_Ankle.mp4
+Impact area: Left Ankle
+Risk level: LOW
+Possible injuries: Ankle sprain | Malleolus fracture | Achilles strain
+
+Patient Summary
+------------------------------------------------------------------------
+On 09 April 2026 01:27:12 PM, the system detected a fall and estimated that the first
+major impact happened around the left ankle.
+
+The current injury risk estimate is LOW. Possible injuries flagged by the system include
+Ankle sprain , Malleolus fracture , Achilles strain.
+
+Motion analysis observed a peak downward spike count of 3 monitored joints, with posture
+confirmation after 0.60 seconds.
+
+The estimated floor reference at detection time was 0.890 in normalized frame coordinates.
+The saved clip includes roughly 5.0 seconds of buffered footage.
+
+The detected impact area was left ankle. Continue to monitor the patient and rest the
+affected area if discomfort develops.
+
+Important note
+------------------------------------------------------------------------
+This report is an automated support summary, not a medical diagnosis. If the patient has severe pain, head injury symptoms, confusion, trouble breathing, or cannot stand safely, seek emergency help.
